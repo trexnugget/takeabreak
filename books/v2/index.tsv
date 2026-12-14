@@ -536,7 +536,7 @@
 4367	Personal Memoirs of U. S. Grant, Complete	Ulysses S. Grant	284530	aud,bio,ill	3909	127611	memoirs_grant_1105_librivox	en	6940
 55201	The Republic of Plato	Plato	248023	cla,phi	0	0		en	751
 5131	Childe Harold's Pilgrimage	George Gordon Byron Byron	40141	aud,cla,poe	12704	15375	childeharoldspilgrimage_1805_librivox	en	183
-31591	Language of Flowers	Kate Greenaway	19922	ill	0	0		en	7167
+31591	Language of Flowers	Kate Greenaway	19922	aud,ill	23123	702	thecherry_2612.poem_librivox	en	7167
 58221	La Odisea	Homer	178743	cla,ill,myt,poe	0	0		es	3010
 71162	The complete works of John Gower, volume 2 : The English works	John Gower	268748	cla,poe	0	0		en	1215
 24518	Memoirs of Extraordinary Popular Delusions and the Madness of Crowds	Charles Mackay	287223	aud,ill	12723	52645	populardelusion_vol2_1805_librivox	en	15653
@@ -5145,7 +5145,7 @@
 22080	True Stories of Wonderful Deeds: Pictures and Stories for Little Folk	Anonymous	14075	aud,ill,kid,myt,sho	17154	5936	truestories_wonderfuldeeds_2205_librivox	en	7621
 27866	Great Britain at War	Jeffery Farnol	27398		0	0		en	134
 34271	Is Polite Society Polite? and Other Essays	Julia Ward Howe	44217		0	0		en	520
-93	Tom Sawyer, Detective	Mark Twain	22216	aud,ill,mys,nov	3881	7706	tom_sawyer_detective_jg_librivox	en	3276
+93	Tom Sawyer, Detective	Mark Twain	22216	aud,ill,mys,nov	22987	8502	tomsawyerdetectiveversion2_2612_librivox	en	3276
 301	The Ballad of Reading Gaol	Oscar Wilde	11371	aud,poe	515	2571	ballad_of_reading_gaol_ll_librivox	en	280
 2817	Chamber Music	James Joyce	3117	aud,poe	22789	1672	chambermusic_2608_librivox	en	149
 8166	Gargantua and Pantagruel, Illustrated, Book 1	François Rabelais	67981	aud,cla,hum,ill,nov	3399	27713	gargantuaandpantagruel_1007_librivox	en	2421
@@ -5587,7 +5587,7 @@
 54532	The Night-Side of Nature; Or, Ghosts and Ghost-Seers	Catherine Crowe	170948	aud,phi,rel	11868	63586	night-side_1806_librivox	en	473
 71794	The history of our Navy from its origin to the present day, 1775-1897, vol. 1 (of 4)	John Randolph Spears	108651	ill	0	0		en	24978
 79385	Five miles to Perdition : A "Young Pete" story	Henry Herbert Knibbs	5559		0	0		en	585
-13413	The Party and Other Stories	Anton Pavlovich Chekhov	68915	sho	0	0		en	242
+13413	The Party and Other Stories	Anton Pavlovich Chekhov	68915	aud,sho	23045	25476	talesofchekhov4_2612_librivox	en	242
 27884	Niels Klim's journey under the ground : being a narrative of his wonderful descent to the subterranean lands; together with an account of th	Ludvig Holberg	36885	aud,hum,ill,nov,sff	3007	13850	niels_klim_0904_librivox	en	3911
 51793	A Short History of Freethought Ancient and Modern, Volume 1 of 2: Third edition, Revised and Expanded, in two volumes	J. M. Robertson	254768	phi,rel	0	0		en	896
 57003	The Intimate Letters of Hester Piozzi and Penelope Pennington, 1788-1821	Hester Lynch Piozzi & Penelope Pennington	146303	bio,ill	0	0		en	3542
@@ -13567,7 +13567,7 @@
 21242	On the Irrawaddy: A Story of the First Burmese War	G. A. Henty	101664	adv,aud	4561	31620	on_irrawaddy_1008_mh_librivox	en	580
 21983	The Continental Monthly, Vol. 4, No. 1, July, 1863: Devoted to Literature and National Policy	Various	81240	per	0	0		en	312
 23810	At Fault	Kate Chopin	59007	nov	0	0		en	200
-27882	Kościuszko : A Biography	Monica M. Gardner	58825	bio	0	0		en	231
+27882	Kościuszko : A Biography	Monica M. Gardner	58825	aud,bio	23108	17753	kosciuszko_2612_librivox	en	231
 33821	Erste Gedichte	Rainer Maria Rilke	17439	poe	0	0		de	118
 36206	Norfolk Annals, Vol. 2 : A Chronological Record of Remarkable Events in the Nineteeth Century	Charles Mackie	294200		0	0		en	851
 37532	The Scottish Fairy Book	Elizabeth W. Grierson	62755	aud,ill,myt,sho	13323	23688	the_scottish_fairy_book_1812_librivox	en	2872
@@ -19481,7 +19481,7 @@
 66070	The Story of Greece: Told to Boys and Girls	Mary Macgregor	101025	aud,ill,kid,myt	17027	42213	story_of_greece_2203_librivox	en	4931
 68008	Venus Equilateral	George O. Smith	131806	nov,sff	0	0		en	974
 70336	Herinneringen van Dr. Aletta H. Jacobs	Aletta H. Jacobs	109326	bio,ill	0	0		nl	5828
-75310	The secret of the caves	Franklin W. Dixon	39896	adv,kid,mys	0	0		en	521
+75310	The secret of the caves	Franklin W. Dixon	39896	adv,aud,kid,mys	22645	14772	thesecretofthecavesversion2_2612_librivox	en	521
 79196	Robert Louis Stevenson reader	Catherine T. Bryce & Robert Louis Stevenson	10834	ill	0	0		en	4615
 592	The Chinese Nightingale, and Other Poems	Vachel Lindsay	17740	aud,poe	9881	6022	chinese_nightingale_and_other_poems_1512_librivox	en	120
 1038	Style	Walter Alexander Raleigh	25860		0	0		en	135
@@ -21368,7 +21368,7 @@
 15750	Pee-wee Harris on the Trail	Percy Keese Fitzhugh	35352	adv,aud,hum,kid	14725	14434	pee-wee_harris_on_the_trail_2003_librivox	en	335
 16402	The works of John Dryden, now first collected in eighteen volumes. Volume 07	John Dryden	126797		0	0		en	428
 17760	How to Enjoy Paris in 1842: Intended to Serve as a Companion and Monitor, Containing: Historical, Political, Commercial, Artistical, Theatri	Francis Hervé	117072	tra	0	0		en	785
-18505	A Popular Schoolgirl	Angela Brazil	64727	kid,nov	0	0		en	515
+18505	A Popular Schoolgirl	Angela Brazil	64727	aud,kid,nov	19912	23299	apopularschoolgirl_2612_librivox	en	515
 19833	The Heroic Enthusiasts (Gli Eroici Furori) Part the Second : An Ethical Poem	Giordano Bruno	28040	phi,poe	0	0		en	161
 19975	Base-ball : How to become a player, with the origin, history and explanation of the game	John Montgomery Ward	36835	aud	15583	12434	baseball_2009_librivox	en	407
 24621	The American family Robinson : or, The adventures of a family lost in the great desert of the West.	D. W. Belisle	88299	adv	0	0		en	399
@@ -23235,7 +23235,7 @@
 66693	Bi-sexual love; the homosexual neurosis	Wilhelm Stekel	85630	psy	0	0		en	520
 67389	Lives of the Founders of the British Museum, Part 1 of 2 : With Notices of Its Chief Augmentors and Other Benefactors, 1570-1870.	Edward Edwards	137018	bio	0	0		en	1193
 70290	The adventures of Hatim Taï, a romance	Anonymous	102627	adv,myt,rom	0	0		en	445
-72719	The Greene murder case	S. S. Van Dine	101179	ill,mys,nov	0	0		en	1697
+72719	The Greene murder case	S. S. Van Dine	101179	aud,ill,mys,nov	20822	35506	greenemurder_2612_librivox	en	1697
 73944	The green bay tree : a novel	Louis Bromfield	109356	nov	0	0		en	544
 75865	Mind reading : How to read people's thoughts	W. E. Skinner	3244	hum	0	0		en	260
 77727	Cinderella : or, The little glass slipper	Anonymous	2865	ill	0	0		en	7880
@@ -64557,7 +64557,7 @@
 75834	Two new poems : Rohallion; the little dragon	Violet Jacob	1040	poe	0	0		en	489
 76393	English ways and by-ways : Being the letters of John and Ruth Dobson written from England to their friend, Leighton Parks	Leighton Parks	51063	hum,tra	0	0		en	294
 76443	Tennis for girls	Florence A. Ballin	11487	ill	0	0		en	4727
-76780	A broken blossom, vol. 2 of 3	Florence Marryat	35470	ill,nov,rom	0	0		en	1258
+76780	A broken blossom, vol. 2 of 3	Florence Marryat	35470	aud,ill,nov,rom	22756	13481	brokenblossom2_2612_librivox	en	1258
 77723	Jungle days	William Beebe	44762	ill	0	0		en	2515
 78921	Sacred symbols in art	Elisabeth Goldsmith	71466	ill	0	0		en	5816
 79010	A book of European statistics	Leo Markun	7049		0	0		en	295
@@ -76655,7 +76655,7 @@
 77551	A sketch of the early days of the woolen industry in North Andover, Massachusetts : an address delivered before the North Andover Historical	Nathaniel Stevens	6767		0	0		en	272
 77640	Kahden tulen välissä : Kolminäytöksinen huvinäytelmä	Frans Talaskivi	17180		0	0		fi	126
 77745	Drie Harten	Jack London	124911		0	0		nl	903
-78185	Household words, No. 20, August 10, 1850 : A weekly journal	Anonymous	24297	per	0	0		en	272
+78185	Household words, No. 20, August 10, 1850 : A weekly journal	Anonymous	24297	aud,per	22992	9877	householdwords20_2612_librivox	en	272
 78575	The lost bride; vol. 1	Georgiana Chatterton	36480		0	0		en	364
 78580	Het intieme leven der vogels	Jac. P. Thijsse	65226	ill	0	0		nl	12439
 78633	The wisdom of the Ouija	W. C. Tuttle	7319		0	0		en	309
@@ -79367,7 +79367,7 @@
 -3771	Grüne Heinrich (zweite Fassung)	Gottfried Keller	0	aud	3771	134734	gruene_heinrich_0912	de	0
 -3776	In the Rain	William Wetmore Story	0	aud	3776	1079	in_the_rain_0912_librivox	en	0
 -3781	Ingoldsby Legends, 1st Series	Richard Harris Barham	0	aud	3781	34851	ingoldsby_legends_1st_gh_librivox	en	0
--3782	Princess Passes	Alice Muriel Williamson & Charles Norris Williamson	0	aud	3782	41791	princess_passes_gh_librivox	en	0
+-3782	Princess Passes	Charles Norris Williamson & Alice Muriel Williamson	0	aud	3782	41791	princess_passes_gh_librivox	en	0
 -3790	Tristram and Iseult & Sohrab and Rustum	Matthew Arnold	0	aud	3790	4291	narrativepoems_arnold_0912_librivox	en	0
 -3792	Leute auf Hemsö	August Strindberg	0	aud	3792	20338	leute_auf_hemsoe_cl_librivox	de	0
 -3793	Christmas Carol Collection 2009	Various	0	aud	3793	5182	carol_collection_0912		0
@@ -80074,7 +80074,7 @@
 -5571	Rule of St. Benedict	Saint Benedict of Nursia	0	aud	5571	9572	rulest_benedict_1107_librivox	en	0
 -5574	עולה (Injustice), with excerpt from The Escaping Club	יוסף חיים ברנר Yosef Haim Brenner & A. J. Evans	0	aud	5574	4678	injustice_1108_librivox		0
 -5575	Cádiz	Benito Pérez Galdós	0	aud	5575	30509	cadiz_1109_librivox	es	0
--5576	Roman Collar Detective	Harold Johnson & Grace Johnson	0	aud	5576	15240	romancollardetective_mt_librivox	en	0
+-5576	Roman Collar Detective	Grace Johnson & Harold Johnson	0	aud	5576	15240	romancollardetective_mt_librivox	en	0
 -5581	Uli der Knecht	Jeremias Gotthelf	0	aud	5581	63198	uli_der_knecht_1108_librivox	de	0
 -5582	In Londen en Parijs	Charles Dickens	0	aud	5582	90875	in_londen_en_parijs_1108_librivox	nl	0
 -5589	Rhymed Receipts for Any Occasion	Imogen Clark	0	aud	5589	3132	rhymed_receipts_any_occasion_1107_librivox	en	0
@@ -80221,7 +80221,7 @@
 -5940	Short Poetry Collection 101	Various	0	aud	5940	4983	shortpoetry_collection_101_librivox	en	0
 -5941	אצל Etsel	אורי ניסן גנסין Uri Nissan Gnessin	0	aud	5941	23072	etsel_1203_librivox	he	0
 -5944	Defense of the Augsburg Confession	Philipp Melanchthon	0	aud	5944	43303	defense_augsburg_jl_librivox	en	0
--5945	Lives of the Queens of England Volume 3	Elisabeth Strickland & Agnes Strickland	0	aud	5945	43928	lives_queens_england_vol3_1202_librivox	en	0
+-5945	Lives of the Queens of England Volume 3	Agnes Strickland & Elisabeth Strickland	0	aud	5945	43928	lives_queens_england_vol3_1202_librivox	en	0
 -5946	Adventskalender 2011	Various	0	aud	5946	14468	adventskalender2011_1111_librivox	de	0
 -5948	Bird in a Gilded Cage	Arthur J. Lamb	0	aud	5948	1388	bird_gildedcage_1110_librivox	en	0
 -5950	Old Man Travelling; Animal Tranquillity and Decay	William Wordsworth	0	aud	5950	1510	oldman_travelling_1110_librivox	en	0
@@ -80263,7 +80263,7 @@
 -6061	Anna Karenina (Dole translation)	Leo Tolstoy	0	aud	6061	132759	annakarenina_mas_1202_librivox	en	0
 -6066	Fairy Tales of Science	John Cargill Brough	0	aud	6066	28802	fairytalesofscience_1203_librivox	en	0
 -6067	Rape of the Lock	Alexander Pope	0	aud	6067	3535	rape_lock_rf_librivox	en	0
--6069	Broken Rosary	Harold Johnson & Grace Johnson	0	aud	6069	15031	brokenrosary_mt_librivox	en	0
+-6069	Broken Rosary	Grace Johnson & Harold Johnson	0	aud	6069	15031	brokenrosary_mt_librivox	en	0
 -6070	Groundwork of the Christian Virtues	William Bernard Ullathorne	0	aud	6070	81642	groundwork_christianvirtues_dv_librivox	en	0
 -6071	Confessions of a Poacher	John Watson	0	aud	6071	12325	confessions_poacher_1603_librivox	en	0
 -6072	Curiosities of Olden Times	Sabine Baring-Gould	0	aud	6072	30938	curiositiesofoldentimes_1211_librivox	en	0
@@ -84688,7 +84688,7 @@
 -16640	Percy Wynn, or Making a Boy of Him	Francis J. Finn, S.J.	0	aud	16640	23208	percywynn_2108_librivox	en	0
 -16641	Rover Vol. 01 No. 12	Lawrence Labree & Seba Smith	0	aud	16641	9546	rover_01_12_2107_librivox	en	0
 -16642	Captain Jinks of the Horse Marines	Clyde Fitch	0	aud	16642	12253	captainjinks_2208_librivox	en	0
--16643	Our Western Birds	Elizabeth Grinnell & Joseph Grinnell	0	aud	16643	14021	ourwesternbirds_2107_librivox	en	0
+-16643	Our Western Birds	Joseph Grinnell & Elizabeth Grinnell	0	aud	16643	14021	ourwesternbirds_2107_librivox	en	0
 -16644	Story Of The World: A Simple History For Boys And Girls	Elizabeth O'Neill	0	aud	16644	64880	story_of_the_world_2204_librivox	en	0
 -16645	National Geographic Magazine Vol. 09 - 11. November 1898	National Geographic Society	0	aud	16645	5013	ngm09_11_2107_librivox	en	0
 -16649	Biblische Geschichten des alten und neuen Bundes für die Jugend	Christoph von Schmid	0	aud	16649	28946	biblische_geschichten_fur_die_jugend_2106_librivox	de	0
@@ -85129,6 +85129,7 @@
 -17509	Cuando el dormido despierte...	H. G. Wells	0	aud	17509	31768	cuandodespierte_2202_librivox	es	0
 -17510	Recurrence	Dorothy Parker	0	aud	17510	1092	recurrence_2201.poem_librivox	en	0
 -17512	Great Sinners of the Bible	Louis Albert Banks	0	aud	17512	29639	greatsinnersofbible_2206_librivox	en	0
+-17513	First Chapter Collection 015	Various	0	aud	17513	18183	fcc015_2612_librivox		0
 -17517	Myths and Legends Around the World - Collection 14	Various	0	aud	17517	13335	mlaw014_2205_librivox	en	0
 -17518	Three Friends; A Story of Rugby in the Forties	Arthur Gray Butler	0	aud	17518	11667	threefriends_2201_librivox	en	0
 -17522	Short Ghost and Horror Collection 059	Various	0	aud	17522	27649	ghohor059_2203_librivox	en	0
@@ -85957,6 +85958,7 @@
 -19185	Twilight Sleep	Edith Wharton	0	aud	19185	32166	twilight_sleep_2305_librivox	en	0
 -19186	Six Years at the Russian Court	Magaretta Eagar	0	aud	19186	20905	sixyears_russiancourt_2308_librivox	en	0
 -19188	Temple: Its Ministry and Services As They Were at the Time of Jesus Christ	Alfred Edersheim	0	aud	19188	39919	temple_ministry_2311_librivox	en	0
+-19191	Судный день ("Йом-Кипур")	Vladimir Korolenko	0	aud	19191	10152	yomkippur_2612_librivox	ru	0
 -19194	Children's Short Works, Vol. 053	Various	0	aud	19194	13119	childrensshortworks053_2308_librivox	en	0
 -19196	Age of the Puritans, Volume 3	Various	0	aud	19196	14521	pur03_2304_librivox	en	0
 -19202	Liberty Bell	Edward Doyle	0	aud	19202	1436	liberty_bell_2304.poem_librivox	en	0
@@ -86226,7 +86228,7 @@
 -19750	Prayers for Heart and Home	Frederick Brotherton Meyer	0	aud	19750	14115	hearthome_2602_librivox	en	0
 -19753	Nightmare	Cornell Woolrich	0	aud	19753	23101	nightmare_2309_librivox	en	0
 -19755	Events of 1848, Especially in Their Relation to Great Britain	Richard Monckton Milnes	0	aud	19755	7214	the_events_of_1848_in_relation_to_great_britain_2310_librivox	en	0
--19757	Letters of Robert Browning and Elizabeth Barrett Barrett, Part 2	Robert Browning & Elizabeth Barrett Browning	0	aud	19757	58857	lettersofrbandebb_2401_librivox	en	0
+-19757	Letters of Robert Browning and Elizabeth Barrett Barrett, Part 2	Elizabeth Barrett Browning & Robert Browning	0	aud	19757	58857	lettersofrbandebb_2401_librivox	en	0
 -19762	A la sombra de un roble	Enrique Menéndez y Pelayo	0	aud	19762	4546	alasombra_deunroble_2310_librivox	es	0
 -19764	rey de las montañas	Edmond About	0	aud	19764	30570	el_rey_de_las_montanas_2312_librivox	es	0
 -19767	World's Best Orations, Volume 2	Various	0	aud	19767	73907	worldsbestorations2_2401_librivox	en	0
@@ -86352,7 +86354,7 @@
 -19994	Short Poetry Collection 274	Various	0	aud	19994	11055	spc274_2604_librivox	en	0
 -19996	Sammlung deutscher Gedichte 041	Various	0	aud	19996	1850	sammlungdeutschergedichte041_2402_librivox	de	0
 -19997	History of Sandford and Merton	Thomas Day	0	aud	19997	56554	thehistoryofsandfordandmerton_2608_librivox	en	0
--19998	Black Tales for White Children	Nancy Stigand & Chauncey Hugh Stigand	0	aud	19998	11989	blacktales_2401_librivox	en	0
+-19998	Black Tales for White Children	Chauncey Hugh Stigand & Nancy Stigand	0	aud	19998	11989	blacktales_2401_librivox	en	0
 -20002	Black Cat Vol. 04 No. 01 October 1898	Various	0	aud	20002	6750	blackcat0401_2402_librivox	en	0
 -20003	Dispatches from the Ruhr	Ernest Hemingway	0	aud	20003	5815	dispatchesfromtheruhr_2312_librivox	en	0
 -20004	Missent: The Story of a Letter	Pansy	0	aud	20004	11803	missent_2607_librivox	en	0
@@ -87003,7 +87005,6 @@
 -21244	These Little Ones	E. Nesbit	0	aud	21244	13370	littleones_2507_librivox	en	0
 -21245	Life of Calvin Coolidge	Horace Green	0	aud	21245	26068	lifeofcalvincoolidge_2601_librivox	en	0
 -21246	Steppenwolf	Hermann Hesse	0	aud	21246	25446	steppenwolf_2501_librivox	en	0
--21247	Secret of the Caves	Franklin W. Dixon	0	aud	21247	14407	secretofthecaves_2502_librivox	en	0
 -21248	Mystery of Cabin Island	Franklin W. Dixon	0	aud	21248	15213	mysterycabinisland_2501_librivox	en	0
 -21249	Dain Curse	Dashiell Hammett	0	aud	21249	25761	daincurse_2502_librivox	en	0
 -21251	Short Poetry Collection 260	Various	0	aud	21251	10934	spc260_2502_librivox	en	0
@@ -87141,6 +87142,7 @@
 -21489	Whispering Lane	Fergus Hume	0	aud	21489	31116	whisperinglane_2504_librivox	en	0
 -21493	Marvels of Machinery in Space (Ed Reads Short Sci-fi, vol. X)	Various	0	aud	21493	29728	marvels_machinery_space_2506_librivox	en	0
 -21494	Customs and Fashions in Old New England	Alice Morse Earle	0	aud	21494	40182	customsandfashions_2504_librivox	en	0
+-21495	Great Events by Famous Historians, Volume 18	Charles F. Horne & Rossiter Johnson	0	aud	21495	61079	greatevents18_2612_librivox	en	0
 -21498	Mis mejores cuentos (novelas breves)	Carmen de Burgos	0	aud	21498	23182	mejorescuentos_2506_librivox	es	0
 -21500	Immortality, Or The Pilgrim's Dream; And Other Poems	Alfred Wheeler	0	aud	21500	5025	immortality_2506_librivox	en	0
 -21501	Tarzan's Sohn	Edgar Rice Burroughs	0	aud	21501	39226	tarzanssohn_2506_librivox	de	0
@@ -87577,6 +87579,7 @@
 -22371	Short Science Fiction Collection 107	Various	0	aud	22371	35677	shortsciencefictioncollection107_2604_librivox	en	0
 -22374	Seventh Vial	James Aitken Wylie	0	aud	22374	33480	seventhvial_2608_librivox	en	0
 -22376	Ten Stories by Nelson Bond	Nelson S. Bond	0	aud	22376	29876	tenstoriesbynelsonbond_2603_librivox	en	0
+-22380	Man's Supreme Inheritance: Conscious Guidance and Control in Relation to Human Evolution in Civilization	F. Matthias Alexander	0	aud	22380	41312	supremeinheritance_2612_librivox	en	0
 -22381	Short Poetry Collection 277	Various	0	aud	22381	7605	spc277_2607_librivox	en	0
 -22382	Everyman at War. Sixty Personal Narratives of the War	Charles B. Purdom	0	aud	22382	57625	everymanatwar_2604_librivox	en	0
 -22383	Naked Communist	W. Cleon Skousen	0	aud	22383	38299	thenakedcommunist_2608_librivox	en	0
@@ -87627,6 +87630,7 @@
 -22513	Ebb and Flow	George William Curtis	0	aud	22513	1158	ebbandflow_2604.poem_librivox	en	0
 -22515	Darkness and Daylight	Mary Jane Holmes	0	aud	22515	45184	darknessanddaylight_2605_librivox	en	0
 -22516	Short Science Fiction Collection 108	Various	0	aud	22516	47767	shortsciencefictioncollection108_2606_librivox	en	0
+-22517	Calendar of Dinners, with 615 Recipes	Marion Harris Neil	0	aud	22517	42691	calendarofdinners_2612_librivox	en	0
 -22518	National Geographic Magazine Vol. 12 - 04. April 1901	National Geographic Society	0	aud	22518	9248	thenationalgeographicmagazinevol12-04_2606_librivox	en	0
 -22520	Mini Multilingual Bedtime Stories	Aesop	0	aud	22520	529	mmbedtimestories_2606_librivox		0
 -22525	Suitor From The Shades	Greye La Spina	0	aud	22525	5205	asuitorfromtheshades_2604_librivox	en	0
@@ -87769,12 +87773,14 @@
 -22895	Short History of Christian Missions from Abraham and Paul to Carey, Livingstone, and Duff	George Smith	0	aud	22895	27355	shorthistoryofchristianmissions_2609_librivox	en	0
 -22897	Open Windows	Sara Teasdale	0	aud	22897	1027	openwindows_2609.poem_librivox	en	0
 -22898	Hudson River Bracketed	Edith Wharton	0	aud	22898	69868	hudsonriverbracketed_2610_librivox	en	0
+-22902	المواكب [Al-Mawakib]	Kahlil Gibran	0	aud	22902	2130	almawakib_2612_librivox		0
 -22906	Selected Articles on Russia: History, Description and Politics	Clara Elizabeth Fanning	0	aud	22906	58872	selectedarticlesrussia_2610_librivox	en	0
 -22907	Vida y pensamientos morales de Confucio	Confucius	0	aud	22907	9133	vidaypensamientosmoralesdeconfucio_2609_librivox	es	0
 -22911	How the Other Half Lives	Jacob A. Riis	0	aud	22911	29142	otherhalf_2610_librivox	en	0
 -22914	By The Wild Honeysuckle	Philip Freneau	0	aud	22914	1216	bythewildhoneysuckle_2609.poem_librivox	en	0
 -22915	Consolación a Marcia	Lucius Annaeus Seneca	0	aud	22915	5261	consolacionamarcia_2609_librivox	es	0
 -22916	Lesser Parables of Our Lord	William Arnot	0	aud	22916	58522	lesserparablesofourlord_2611_librivox	en	0
+-22920	Retratos de Mujeres Españolas del Siglo XIX	Joaquín Ezquerra Del Bayo & Luis Pérez Bueno	0	aud	22920	19446	retratosmujeresesp_2612_librivox	es	0
 -22921	Social Life in Cameron, Starr and Zapata Counties	Jovita González Mireles	0	aud	22921	10210	sociallife_2611_librivox	en	0
 -22928	Treatise on the Anger of God	Lactantius	0	aud	22928	7051	treatiseontheangerofgod_2609_librivox	en	0
 -22929	Darkwater: Voices From Within the Veil	W. E. B. Du Bois	0	aud	22929	25981	darkwater_2610_librivox	en	0
@@ -87809,4 +87815,5 @@
 -23080	Portrait of a Dog	Mazo De la Roche	0	aud	23080	11160	portraitofadog_2611_librivox	en	0
 -23083	Time	Olaf Stapledon	0	aud	23083	795	time_2611.poem_librivox	en	0
 -23084	Olivia in the Autumn	Madison Cawein	0	aud	23084	1136	oliviaintheautumn_2612.poem_librivox	en	0
+-23088	Life of Saint Aloysius Gonzaga	J. F. X. O'Conor	0	aud	23088	11503	lifesaintaloysiusgonzaga_2612_librivox	en	0
 -23101	Silent Hour	Rainer Maria Rilke	0	aud	23101	735	silenthour_2612.poem_librivox	en	0
