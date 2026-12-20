@@ -15,7 +15,7 @@ a{color:var(--gold)}
 </style></head><body><main>
 <h1>TakeABreak – Privacy Policy</h1>
 <p><strong>App:</strong> TakeABreak: Stop Doomscrolling (Android)
-<strong>Effective date:</strong> 25 November 2026 (app version 4.39)
+<strong>Effective date:</strong> 20 December 2026 (app version 4.44)
 <strong>Developer:</strong> Anup Agarwal
 <strong>Contact:</strong> anupagarwal199@gmail.com</p>
 
@@ -54,14 +54,18 @@ a{color:var(--gold)}
 <ul>
 <li><strong>Your first name</strong>, taken from your Google account. You can change it in Settings → Leaderboard.</li>
 <li><strong>Your total screen time for the week</strong>, as one number for the whole phone, and how many days it covers. It's sent a few times a day while you're signed in.</li>
-<li><strong>Your reading time for the week</strong>, as one number (books, audiobooks and reading apps together), shown next to your name. It never changes your rank. Which books you read is never sent.</li>
+<li><strong>Your reading time for the week</strong>, as one number (books, audiobooks and reading apps together), shown next to your name. It never changes your rank. Which books you read is never sent, except the book of a book club you start or join (section 3a).</li>
 <li><strong>Your groups:</strong> the names of groups you start, and which groups you're in.</li>
 <li><strong>Your profile (from 4.39):</strong> the character picture and frame you pick, your current and longest streak, shields, challenge level, best finish, duels won and lost, your total reading time, your badges, the month you joined, and your @username (unique; made from your first name, and you can change it).</li>
 <li><strong>Your daily totals (from 4.39):</strong> your total screen time for each of the last 14 days, as one number per day for the whole phone, so friends can see the "you vs them" chart.</li>
 <li><strong>Who you follow and who you block.</strong></li>
 <li><strong>Duels:</strong> who's in the duel, its length and status, and both people's total screen time for each day of the duel.</li>
 <li><strong>Your progress</strong> (challenge level, streak, shields, picture, frame, duel record and badges), kept with your account so it comes back if you reinstall.</li>
-<li><strong>A notification token</strong>, so the server can tell you about new followers, duel invites and duel results.</li>
+<li><strong>Cheers (from 4.44):</strong> who you cheered and on which day. The person you cheer gets one summary notification a day with the count and some names. Cheers are deleted after 3 days.</li>
+<li><strong>"Streak at risk" (from 4.44):</strong> when your streak of 3 days or more could end today, your phone sends your streak length so the people who follow you can get one notification that day.</li>
+<li><strong>Events (from 4.44):</strong> if you join an event such as "New Year, Less Phone", the minutes of screen time you've saved compared with your own base, as one number, so everyone's total can be shown. Your result, medal and daily numbers stay on your phone.</li>
+<li><strong>App suggestions (from 4.43):</strong> the name and package of a reading app you suggest, and your up or down votes on suggestions. Others see the suggestion and the vote counts, never who voted.</li>
+<li><strong>A notification token</strong>, so the server can tell you about new followers, duel invites and duel results, cheers, club invites and @mentions.</li>
 <li><strong>Your Google account email, name and account ID</strong>, and a user ID. These are kept by Google's Firebase Authentication so you can sign in. They're never shown to other users.</li>
 </ul>
 <p>When you sign in and use the leaderboard, Google's Firebase services also process your IP address and basic device information (such as Android version and phone model) to keep sign-in secure and prevent abuse.</p>
@@ -70,6 +74,16 @@ a{color:var(--gold)}
 <p><strong>Your profile:</strong> anyone signed in who opens your profile (from Ranks, a group or your profile link) sees your name, @username, picture, frame, streak, who you follow and who follows you, your profile stats and your daily totals for the last 7 days, and can challenge you to a duel. In a duel, the other person sees your total for each duel day. People you block can't follow you or challenge you.</p>
 <p><strong>Where it's kept:</strong> on Google Firebase (Cloud Firestore in Google's Mumbai, India region, and Firebase Authentication, which may store sign-in records outside India). Google acts as a service provider and doesn't use this data for advertising.</p>
 <p><strong>How long:</strong> the boards only show this week and last week, and older weekly totals are deleted each time the app syncs. Signing out removes your weekly totals straight away. Your name, group memberships, profile, follows and progress are kept until you leave a group or delete your leaderboard account. Duels are kept until you or the other person deletes their account. A group's admin can remove members; removed members can join again with the code. If you uninstall without signing out, your last two weekly totals stay stored (no longer shown after two weeks) until you ask me to delete them.</p>
+<h2 id="clubs">3a. Book clubs and club chat (optional, from 4.44)</h2>
+<p>If you're signed in, you can start a book club or join one with its code or an invite. Nothing is sent unless you do.</p>
+<ul>
+<li><strong>What's kept:</strong> the club's name, its book (title, author, number of pages, and the cover and ID from Google Books when it came from there), who's in it and who started it. For each member: first name, @username, picture and frame, how far through the club's book they are (percent, and page for books read outside the app), their total reading time this week, and when they joined and finished.</li>
+<li><strong>Club chat:</strong> the messages you write (text only, up to 500 characters), replies, @mentions and reactions, with your name and the time. Only members of that club can read them. Only an @mention sends a notification.</li>
+<li><strong>Respectful chat:</strong> messages are checked on your phone and on the server for abusive words, links and phone numbers; ones that break the rules are hidden. You can report a message or block someone; reports (who reported which message and why) are kept so messages can be reviewed and hidden. The club's owner can delete messages and remove members. You agree to the <a href="community.html">Community rules</a> before your first message.</li>
+<li><strong>Who can see it:</strong> only the club's members. Nobody can browse or search clubs; a club can only be opened with its code.</li>
+<li><strong>How long:</strong> until you leave the club, or the club is deleted (by its owner, or when its last member leaves), which deletes its messages and everyone's progress in it. Deleting your account deletes your messages, takes you out of every club and deletes your invites.</li>
+</ul>
+<p><strong>Books read outside the app (from 4.44).</strong> You can add any book you're reading elsewhere. Searching for it sends what you type to Google Books, which returns titles, authors, page counts and covers; your name and account aren't sent with it. The books you add, your pages and your reading timer stay on your phone, except a club's book as above.</p>
 <p><strong>Security:</strong> data is encrypted in transit, and the server's access rules only let you change your own name, score, profile, follows and memberships, and your own days in a duel. Nobody can browse the list of groups; a group can only be opened with its code.</p>
 
 <h2>4. App statistics, crash reports and news</h2>
@@ -106,7 +120,7 @@ a{color:var(--gold)}
 <h2 id="delete-account">8. Deleting your data and your leaderboard account</h2>
 <div class="box">
 <p><strong>Data on your phone:</strong> go to Settings → Apps → TakeABreak → Storage → Clear data, or uninstall the app. Either one removes it all permanently. You can also take back any permission at any time in your phone's settings.</p>
-<p><strong>Leaderboard account, in the app:</strong> open the ☰ menu on Home → Settings → Leaderboard → <strong>Delete my leaderboard account</strong>. This removes your name, every weekly total, your group memberships, your profile, @username and daily totals, your follows and blocks, your duels, your saved progress and your sign-in account straight away.</p>
+<p><strong>Leaderboard account, in the app:</strong> open the ☰ menu on Home → Settings → Leaderboard → <strong>Delete my leaderboard account</strong>. This removes your name, every weekly total, your group memberships, your profile, @username and daily totals, your follows and blocks, your duels, your cheers, your app votes, your event number, your club memberships, progress and messages, club invites, your saved progress and your sign-in account straight away.</p>
 <p><strong>Leaderboard account, without the app:</strong> email <a href="mailto:anupagarwal199@gmail.com?subject=Delete%20my%20TakeABreak%20account">anupagarwal199@gmail.com</a> with the subject "Delete my TakeABreak account", from the Google account you signed in with. I'll delete the same data within 30 days and reply when it's done.</p>
 <p><strong>Only some of it:</strong> Settings → Leaderboard → <strong>Sign out</strong> removes your weekly totals and stops uploads, but keeps your name and groups for when you sign back in. Leaving a group removes you from it.</p>
 </div>
@@ -119,7 +133,8 @@ a{color:var(--gold)}
 
 <h2>11. Changes to this policy</h2>
 <p>When this policy changes, the new version is posted at this same address with a new effective date. Your screen-time data (which apps you use, when, and for how long) and your personal information are handled only as described here. If that ever changes, you'll be told in the app before it happens.</p>
-<p class="muted">25 November 2026 (4.39): friends, profiles and duels. If you're signed in, your profile, streak and daily screen time totals for the last 2 weeks are kept so friends can compare, plus follows, duels and your progress (section 3). Android backup is now on for the app's own data (section 2).<br>
+<p class="muted">20 December 2026 (4.44): book clubs and club chat (section 3a), with the Community rules; adding books read outside the app (searching Google Books); cheers, "streak at risk" notifications to followers, and events (section 3). 4.43: suggesting and voting on reading apps (section 3).<br>
+25 November 2026 (4.39): friends, profiles and duels. If you're signed in, your profile, streak and daily screen time totals for the last 2 weeks are kept so friends can compare, plus follows, duels and your progress (section 3). Android backup is now on for the app's own data (section 2).<br>
 18 November 2026 (4.33 and 4.34): app statistics note how far you got in first-time setup, and whether you read or listen, with your weekly reading time as a rough range (section 4).<br>
 18 November 2026 (4.32): the Library needs a Google sign-in, which also joins the leaderboard (sections 3 and 5); the reader's dictionary is downloaded once and works offline (section 5).<br>
 17 November 2026 (4.30): you can import your own EPUB books (section 5). They stay on your phone and are never uploaded.<br>
