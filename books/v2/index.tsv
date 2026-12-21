@@ -14050,7 +14050,7 @@
 3242	The Doctor : A Tale of the Rockies	Ralph Connor	95596	nov	0	0		en	303
 3766	Coniston — Complete	Winston Churchill	170145	nov	0	0		en	472
 5195	Cape Cod Stories	Joseph Crosby Lincoln	54167	aud,hum,sho	7362	20846	capecodstories_dw_librivox	en	293
-6006	Under the Storm	Charlotte M. Yonge	61723	nov	0	0		en	595
+6006	Under the Storm	Charlotte M. Yonge	61723	aud,nov	23028	26478	underthestorm_2612_librivox	en	595
 7106	Adventures of Huckleberry Finn, Chapters 31 to 35	Mark Twain	12306	adv,cla,ill,nov	0	0		en	2236
 8871	A Desperate Character and Other Stories	Ivan Sergeevich Turgenev	73108	sho	0	0		en	260
 10075	A Narrative of the Life and Adventures of Venture, a Native of Africa, but Resident above Sixty Years in the United States of America, Relat	Venture Smith	9763	aud,bio	8040	3407	life_venture_1308_lv	en	138
@@ -27776,7 +27776,7 @@
 41509	The Mystery of the Lost Dauphin (Louis XVII)	Emilia Pardo Bazán	71785	rom	0	0		en	473
 41642	The Court of Cacus; Or, The Story of Burke and Hare	Alexander Leighton	76983		0	0		en	234
 41729	Kisington Town	Abbie Farwell Brown	44722	adv,aud,kid,nov	16380	18488	kisingtontown_2604_librivox	en	902
-42013	Salem Chapel, v. 1/2	Mrs. Oliphant	80275	nov	0	0		en	329
+42013	Salem Chapel, v. 1/2	Mrs. Oliphant	80275	aud,nov	23050	26616	salemchapelv1_2612_librivox	en	329
 42463	La Vie de Madame Élisabeth, soeur de Louis XVI, Volume 2	A. de Beauchesne	240052	bio,ill	0	0		fr	2810
 42663	Histoire des salons de Paris (Tome 3/6) : Tableaux et portraits du grand monde sous Louis XVI, Le Directoire, le Consulat et l'Empire, la Re	Laure Junot Abrantès	92727		0	0		fr	326
 42791	Notes and Queries, Number 176, March 12, 1853 : A Medium of Inter-communication for Literary Men, Artists, Antiquaries, Genealogists, etc.	Various	24746	per	0	0		en	162
@@ -78479,7 +78479,7 @@
 -1597	Varney, the Vampyre Vol. 1	Thomas Peckett Prest	0	aud	1597	75910	varney_vampyre1_0811_librivox	en	0
 -1598	Short Poetry Collection 129	Various	0	aud	1598	1500	shortpoetry129_1403_librivox	en	0
 -1600	Beautiful Stories from Shakespeare	E. Nesbit	0	aud	1600	18137	stor_shkspr_0812_librivox	en	0
--1602	Confessions of Two Brothers	John Cowper Powys & Llewelyn Powys	0	aud	1602	19877	confessions_of_two_bros_kf_gp_librivox1	en	0
+-1602	Confessions of Two Brothers	Llewelyn Powys & John Cowper Powys	0	aud	1602	19877	confessions_of_two_bros_kf_gp_librivox1	en	0
 -1607	Secret	William Cosmo Monkhouse	0	aud	1607	1768	secret_0711_librivox	en	0
 -1612	Short Poetry Collection 053	Various	0	aud	1612	2324	shortpoetry_053_librivox	en	0
 -1614	20.000 Meilen unter dem Meer	Jules Verne	0	aud	1614	53728	20000_meilen_1001_librivox	de	0
@@ -81405,7 +81405,7 @@
 -9034	Short Poetry Collection 134	Various	0	aud	9034	2008	spc134_1408_librivox	en	0
 -9040	Coffee Break Collection 010 - War and Conflict	Various	0	aud	9040	8608	coffeebreak_010_1410_librivox	en	0
 -9042	Judith Trachtenberg	Karl Emil Franzos	0	aud	9042	23920	judith_trachtenberg_1408_librivox	de	0
--9044	Lives of the Queens of England Volume 6	Agnes Strickland & Elisabeth Strickland	0	aud	9044	68515	lives_queens_of_england_6_amb_1506_librivox	en	0
+-9044	Lives of the Queens of England Volume 6	Elisabeth Strickland & Agnes Strickland	0	aud	9044	68515	lives_queens_of_england_6_amb_1506_librivox	en	0
 -9048	National Geographic Magazine Vol. 04	National Geographic Society	0	aud	9048	31377	ngm04_1501_librivox	en	0
 -9051	Measure Of A Man; A Tale Of The Big Woods	Norman Duncan	0	aud	9051	28005	measureofaman_1408_librivox	en	0
 -9052	めぐりあひ (Meguriai)	Shuusei Tokuda	0	aud	9052	5876	meguriai_1409_librivox	ja	0
@@ -84688,7 +84688,7 @@
 -16640	Percy Wynn, or Making a Boy of Him	Francis J. Finn, S.J.	0	aud	16640	23208	percywynn_2108_librivox	en	0
 -16641	Rover Vol. 01 No. 12	Lawrence Labree & Seba Smith	0	aud	16641	9546	rover_01_12_2107_librivox	en	0
 -16642	Captain Jinks of the Horse Marines	Clyde Fitch	0	aud	16642	12253	captainjinks_2208_librivox	en	0
--16643	Our Western Birds	Joseph Grinnell & Elizabeth Grinnell	0	aud	16643	14021	ourwesternbirds_2107_librivox	en	0
+-16643	Our Western Birds	Elizabeth Grinnell & Joseph Grinnell	0	aud	16643	14021	ourwesternbirds_2107_librivox	en	0
 -16644	Story Of The World: A Simple History For Boys And Girls	Elizabeth O'Neill	0	aud	16644	64880	story_of_the_world_2204_librivox	en	0
 -16645	National Geographic Magazine Vol. 09 - 11. November 1898	National Geographic Society	0	aud	16645	5013	ngm09_11_2107_librivox	en	0
 -16649	Biblische Geschichten des alten und neuen Bundes für die Jugend	Christoph von Schmid	0	aud	16649	28946	biblische_geschichten_fur_die_jugend_2106_librivox	de	0
@@ -86530,6 +86530,7 @@
 -20340	Sowing Seeds in Danny	Nellie McClung	0	aud	20340	20939	sowingseedsindanny_2403_librivox	en	0
 -20341	Blickling Homilies	Unknown	0	aud	20341	18852	blicklinghomilies_2505_librivox	en	0
 -20342	Little Jack Rabbit and Professor Crow	David Cory	0	aud	20342	6530	jackrabbitandcrow_2406_librivox	en	0
+-20343	History of the Israelitish Nation	Archibald Alexander	0	aud	20343	122583	historyisraelitishnation_2612_librivox	en	0
 -20344	Dernier Jour d’un Condamné	Victor Hugo	0	aud	20344	14222	dernierjourduncondamne_2403_librivox	fr	0
 -20345	Abroad with Mark Twain and Eugene Field - Tales They Told to a Fellow Correspondent	Henry William Fischer	0	aud	20345	22627	abroadwithmarktwain_2404_librivox	en	0
 -20348	Clarel	Herman Melville	0	aud	20348	54410	clarel_2407_librivox	en	0
@@ -87332,6 +87333,7 @@
 -21874	Thrill Book Vol. II No. 3, August 1, 1919	Various	0	aud	21874	33121	thrillbookvol2no3_2603_librivox	en	0
 -21875	Rival Queens	John Dryden & Nathaniel Lee	0	aud	21875	10359	therivalqueens_2607_librivox	en	0
 -21877	Poet And The Bird	Elizabeth Barrett Browning	0	aud	21877	1397	thepoetandthebird_2508.poem_librivox	en	0
+-21879	Reitzel-Buch	Robert Reitzel	0	aud	21879	80683	dasreitzel-buch_2612_librivox	de	0
 -21882	Tarka the Otter	Henry Williamson	0	aud	21882	25929	tarka_2601_librivox	en	0
 -21883	Epochs of American History: Formation of the Union 1750-1829	Albert Bushnell  Hart	0	aud	21883	29375	formationoftheunion_2601_librivox	en	0
 -21885	Trees and Tree Drawing	Edward Charles Clifford	0	aud	21885	8179	treedrawing_2508_librivox	en	0
@@ -87354,6 +87356,7 @@
 -21911	Captain Billy's Whiz Bang, Vol. 3, No. 32, April, 1922	W. H. Fawcett	0	aud	21911	7333	whizbangv3n32_2512_librivox	en	0
 -21912	Nana, Book Nine of Rougon-Macquart Cycle	Émile Zola	0	aud	21912	65302	nanaversion2booknine_2510_librivox	en	0
 -21914	Prince and the Dragons	Tudor Jenks	0	aud	21914	2551	princeandthedragons_2510_librivox	en	0
+-21915	Cambridge Modern History. Volume 06, The Eighteenth Century	Various	0	aud	21915	175797	cambridgemodernhistory6_2612_librivox	en	0
 -21916	batalla de los Arapiles (Versión 2). Episodios Nacionales X. Serie 1.	Benito Pérez Galdós	0	aud	21916	41557	batalladelosarapiles_2511_librivox	es	0
 -21917	Runaway Slave at Pilgrim's Point and Selected Other Poems	Elizabeth Barrett Browning	0	aud	21917	5016	runawayslave_2510_librivox	en	0
 -21918	Circe, Volume I	Mary Elizabeth Braddon	0	aud	21918	13455	circe_vol1_2608_librivox	en	0
@@ -87780,6 +87783,7 @@
 -22914	By The Wild Honeysuckle	Philip Freneau	0	aud	22914	1216	bythewildhoneysuckle_2609.poem_librivox	en	0
 -22915	Consolación a Marcia	Lucius Annaeus Seneca	0	aud	22915	5261	consolacionamarcia_2609_librivox	es	0
 -22916	Lesser Parables of Our Lord	William Arnot	0	aud	22916	58522	lesserparablesofourlord_2611_librivox	en	0
+-22917	Multilingual Short Works Collection 043 - Poetry & Prose	Various	0	aud	22917	11658	msw043_2612_librivox		0
 -22920	Retratos de Mujeres Españolas del Siglo XIX	Joaquín Ezquerra Del Bayo & Luis Pérez Bueno	0	aud	22920	19446	retratosmujeresesp_2612_librivox	es	0
 -22921	Social Life in Cameron, Starr and Zapata Counties	Jovita González Mireles	0	aud	22921	10210	sociallife_2611_librivox	en	0
 -22928	Treatise on the Anger of God	Lactantius	0	aud	22928	7051	treatiseontheangerofgod_2609_librivox	en	0
@@ -87804,16 +87808,23 @@
 -22986	Selected Articles on War - Cause and Cure	Julia Emily Johnsen	0	aud	22986	45941	selectedarticleswar_2611_librivox	en	0
 -22991	Pilgrimage	Johan Bojer	0	aud	22991	13319	pilgrimage_2610_librivox	en	0
 -22997	Loose Ladies	Viña Delmar	0	aud	22997	25123	looseladies_2611_librivox	en	0
+-22998	Poesías de la Señorita Doña Gertrudis Gómez de Avellaneda	Gertrudis Gómez de Avellaneda	0	aud	22998	10971	poesiasdelasenoritadonagertrudisgomezde_2612_librivox	es	0
 -23001	A New And Accurate Description Of The Coast Of Guinea, Divided Into The Gold, The Slave, And The Ivory Coasts (selected letters)	Willem Bosman	0	aud	23001	24548	coastofguinea_2611_librivox	en	0
+-23015	Short Nonfiction Collection, Vol. 112	Various	0	aud	23015	13959	snf112_2612_librivox	en	0
 -23033	Black Cat Vol. 06 No. 11 August 1901	Various	0	aud	23033	7486	blackcat0611_2611_librivox	en	0
 -23038	Furthest Fury	Carolyn Wells	0	aud	23038	25129	furthestfury_2612_librivox	en	0
 -23039	Short Poetry Collection 282	Various	0	aud	23039	10151	spc282_2612_librivox	en	0
 -23040	Selected Articles on Child Labor	Edna D. Bullock	0	aud	23040	35676	selectedarticleschildlabor_2611_librivox	en	0
 -23042	Adventskalender 2026	Various	0	aud	23042	13771	adventskalender2026_2611_librivox	de	0
+-23046	Babes in Toyland	Anna Alice Chapin & Glen MacDonough	0	aud	23046	12648	babesintoyland_2612_librivox	en	0
 -23052	Black Cat Vol. 06 No. 12 September 1901	Various	0	aud	23052	6422	blackcatl0612_2611_librivox	en	0
 -23053	High Flight	John Gillespie Magee, Jr.	0	aud	23053	1434	highflight1_2611.poem_librivox	en	0
+-23069	Nero: The Singing Emperor Of Rome	Arthur Weigall	0	aud	23069	45151	nerosingingemperor_2612_librivox	en	0
 -23080	Portrait of a Dog	Mazo De la Roche	0	aud	23080	11160	portraitofadog_2611_librivox	en	0
 -23083	Time	Olaf Stapledon	0	aud	23083	795	time_2611.poem_librivox	en	0
 -23084	Olivia in the Autumn	Madison Cawein	0	aud	23084	1136	oliviaintheautumn_2612.poem_librivox	en	0
 -23088	Life of Saint Aloysius Gonzaga	J. F. X. O'Conor	0	aud	23088	11503	lifesaintaloysiusgonzaga_2612_librivox	en	0
+-23094	Master of the Day of Judgment	Leo Perutz	0	aud	23094	16959	masterdayjudgment_2612_librivox	en	0
 -23101	Silent Hour	Rainer Maria Rilke	0	aud	23101	735	silenthour_2612.poem_librivox	en	0
+-23103	Soldado Desconocido	Salomón de la Selva	0	aud	23103	4699	soldadodesconocido_2612_librivox	es	0
+-23160	Drums of the Sunset	Robert E. Howard	0	aud	23160	4205	drumsofthesunset_2612_librivox	en	0
